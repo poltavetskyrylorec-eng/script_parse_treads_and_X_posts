@@ -1,0 +1,63 @@
+# Джерела для парсингу. Оновлюйте списки без зміни Python-коду.
+# Файл має бути UTF-8 (без cp1251).
+
+threads_profiles:
+  - "https://www.threads.com/@gorokhovsky?hl=uk"
+  - "https://www.threads.com/@macpaw?hl=uk"
+  - "https://www.threads.com/@andriidligach?hl=uk"
+  - "https://www.threads.com/@klopotenko"
+  - "https://www.threads.com/@doucommunity"
+  - "https://www.threads.com/@ain_ukraine"
+  - "https://www.threads.com/@forbes.ukraine.official"
+  - "https://www.threads.com/@maksym.dubrovets"
+  - "https://www.threads.com/@danapavlychko"
+  - "https://www.threads.com/@monobank.ua"
+  - "https://www.threads.com/@mila.kushchak"
+
+threads_topics:
+  - '"ШІ" OR "штучний інтелект"'
+  - '"маркетинг" AND "бізнес"'
+  - '"стартап" OR "продукт"'
+  - '"ChatGPT" AND ("трафік" OR "маркетинг" OR "продажі")'
+  - '"AI SEO" OR "GEO" OR "generative engine"'
+  - '"Google AI" OR "AI Overviews" OR "штучний інтелект" AND "пошук"'
+  - '"промпт" AND ("маркетинг" OR "SEO" OR "контент")'
+
+# Український X (Twitter) — 10 тематичних запитів × топ-6 постів (див. X_TOP_POSTS_PER_TOPIC)
+twitter_x_ukr:
+  - "ШІ"
+  - "ChatGPT українською"
+  - "штучний інтелект бізнес"
+  - "SEO 2026"
+  - "діджитал маркетинг"
+  - "контент маркетинг"
+  - "стартап Україна"
+  - "підприємець"
+  - "бізнес в Україні 2026"
+  - "AI пошук"
+
+# Threads EN — 5 профілів × топ-10 + 3 теми пошуку × ~10 (TOP_POSTS_PER_TOPIC)
+threads_profiles_en:
+  - "https://www.threads.com/@gregisenberg"
+  - "https://www.threads.com/@sahilbloom"
+  - "https://www.threads.com/@jackfriks"
+  - "https://www.threads.com/@amandanat"
+  - "https://www.threads.com/@logankilpatrick"
+
+threads_topics_en:
+  - '"AI search" OR "GEO SEO"'
+  - '"B2B marketing 2026"'
+  - '"SaaS growth"'
+
+# English X — 3 теми пошуку + 5 профілів (Tweet Scraper V2, tweetLanguage: en)
+twitter_x_en:
+  - "GEO SEO AI search 2026"
+  - "B2B marketing AI"
+  - "SaaS growth founder"
+
+twitter_x_profiles_en:
+  - "https://x.com/katebour"
+  - "https://x.com/thecoolestcool"
+  - "https://x.com/peeplaja"
+  - "https://x.com/alexhormozi"
+  - "https://x.com/codie_sanchez"

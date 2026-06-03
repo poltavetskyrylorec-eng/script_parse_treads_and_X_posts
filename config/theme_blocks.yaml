@@ -1,0 +1,49 @@
+# Тематичні блоки та підписи профілів для Claude (X). Синхронізуйте з queries у sources.yaml.
+
+x_ukr:
+  query_to_block:
+    "ШІ": "AI/tech"
+    "ChatGPT українською": "AI/tech"
+    "штучний інтелект бізнес": "AI/tech"
+    "SEO 2026": "Маркетинг/SEO"
+    "діджитал маркетинг": "Маркетинг/SEO"
+    "контент маркетинг": "Маркетинг/SEO"
+    "стартап Україна": "Бізнес/Founder"
+    "підприємець": "Бізнес/Founder"
+    "бізнес в Україні 2026": "Бізнес/Founder"
+    "AI пошук": "Тренди"
+  blocks:
+    - block: "AI/tech"
+      focus: "Найближче до dabud.ai"
+      queries: ["ШІ", "ChatGPT українською", "штучний інтелект бізнес"]
+    - block: "Маркетинг/SEO"
+      focus: "SEO, контент, діджитал"
+      queries: ["SEO 2026", "діджитал маркетинг", "контент маркетинг"]
+    - block: "Бізнес/Founder"
+      focus: "Стартапи, підприємництво, UA-бізнес"
+      queries: ["стартап Україна", "підприємець", "бізнес в Україні 2026"]
+    - block: "Тренди"
+      focus: "AI-пошук, видимість у LLM"
+      queries: ["AI пошук"]
+
+x_en:
+  query_to_block:
+    "GEO SEO AI search 2026": "AI/GEO"
+    "B2B marketing AI": "B2B"
+    "SaaS growth founder": "Founder"
+  blocks:
+    - block: "AI/GEO"
+      focus: "GEO, AI search, dabud.ai core"
+      queries: ["GEO SEO AI search 2026"]
+    - block: "B2B"
+      focus: "B2B marketing + AI"
+      queries: ["B2B marketing AI"]
+    - block: "Founder"
+      focus: "SaaS growth, founders"
+      queries: ["SaaS growth founder"]
+  profile_labels:
+    katebour: "Katelyn Bourgoin (@katebour)"
+    thecoolestcool: "Ross Simmonds (@thecoolestcool)"
+    peeplaja: "Peep Laja (@peeplaja)"
+    alexhormozi: "Alex Hormozi (@alexhormozi)"
+    codie_sanchez: "Codie Sanchez (@codie_sanchez)"

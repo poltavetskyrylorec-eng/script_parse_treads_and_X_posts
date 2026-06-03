@@ -1,0 +1,46 @@
+# Реальні input schema Apify actors (перевірено в Console).
+# Profiles: https://console.apify.com/actors/TR76ZDuXcnEjKLM02/input
+# Topics:   https://console.apify.com/actors/FP43CZrdHtiSNn4SY/input
+
+threads_profiles:
+  actor_id_env: APIFY_THREADS_PROFILES_ACTOR_ID
+  input:
+    includeProfileInfo: true
+    maxPostsPerProfile: 50  # перезаписується з MAX_POSTS_PER_SOURCE
+    usernames: []  # заповнюється з config/sources.yaml (URLs → username)
+    proxyConfiguration:
+      useApifyProxy: true
+      apifyProxyGroups:
+        - RESIDENTIAL
+
+threads_topics:
+  actor_id_env: APIFY_THREADS_TOPICS_ACTOR_ID
+  # Один run = один searchQuery. before/after = попередній календарний тиждень (пн–нд).
+  input:
+    maxPosts: 100  # перезаписується з MAX_POSTS_PER_SOURCE
+    searchQuery: ""  # перезаписується для кожного запиту з sources.yaml
+    sort: top
+    after: ""   # початок періоду (пн, нижня межа), YYYY-MM-DD
+    before: ""  # кінець періоду (нд, верхня межа), YYYY-MM-DD
+
+# Tweet Scraper V2 (apidojo): https://apify.com/apidojo/tweet-scraper/input
+# Actor ID: 61RPP7dywgiy0JPD0 — один run, усі searchTerms з sources.yaml
+twitter_x:
+  actor_id_env: APIFY_TWITTER_ACTOR_ID
+  enabled_if_env_exists: true
+  input:
+    customMapFunction: "(object) => { return {...object} }"
+    includeSearchTerms: true
+    maxItems: 400
+    onlyImage: false
+    onlyQuote: false
+    onlyTwitterBlue: false
+    onlyVerifiedUsers: false
+    onlyVideo: false
+    searchTerms: []
+    sort: Top
+    startUrls: []
+    tweetLanguage: uk
+    twitterHandles: []
+    start: ""
+    end: ""
